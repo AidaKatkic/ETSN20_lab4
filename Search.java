@@ -45,7 +45,8 @@ public class Search {
             }
 
         } catch (IOException e) {
-            System.out.println("Error reading file: " + fileName);
+            System.err.println("Error reading file: " + fileName
+                    + " - " + e.getMessage());
         }
     }
 }
